@@ -1,0 +1,313 @@
+*{
+    padding: 0px;
+    margin: 0px;
+   font-family: sans-serif;
+}
+.nav{
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 0;
+}
+.nav-bar{
+    background-image: url("logo2-removebg-preview.png");
+    background-size: cover;
+    height: 100px;
+    width: 160px;
+    margin-left: 150px;
+
+}
+.nav button{
+     margin-right: 120px;
+     padding: 7px;
+     width: 80px;
+     background-color: rgba(228, 61, 32, 0.877);
+     border: none;
+}
+button a{
+    text-decoration: none;
+    color: white;
+}
+header{
+    background-image: url("netflix.jpg");
+    object-fit: cover;
+    background-size: cover;
+    height: 100vh;
+}
+.line{
+    color: white;
+    margin-top: 150px;
+    margin-left: 450px;
+
+}
+.khan{
+    display: flex;
+}
+.hero{
+    width: 580px;
+    font-size: 50px;
+    font-weight: 800;
+}
+.small{
+    font-size: 20px;
+    font-weight: 700;
+    padding-left: 80px;
+    padding-top: 20px;
+}
+.sec{
+    margin-right: 300px;
+    width: 700px; 
+}
+.medium{
+    font-weight: 600;
+    padding-top: 20px;
+}
+.inputs input{
+   padding: 10px;
+   width: 300px;
+   background-color: rgba(43, 41, 41, 0.651);
+   color: white;
+   border: none;
+   margin-top: 20px;
+   border: 1px solid white;
+}
+.bun button{
+    padding: 7px;
+    width: 150px;
+    margin-top: 20px;
+    margin-left: 10px;
+    background-color:rgba(228, 61, 32, 0.877) ;
+    color: white;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+}
+.image{
+    height: 350px;
+    background-color: black;
+    margin-top: 113px;
+    border-top: 2px solid whitesmoke;
+}
+.box{
+    height: 250px;
+    width: 200px;
+    border: 2px solid black;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.parent{
+    display: flex;
+    justify-content: space-evenly;
+}
+.image h2{
+    padding-left: 50px;
+}
+.img1 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    background-repeat: no-repeat;
+}
+.img2 img{
+    height: 100%;
+    width: 100%;
+    object-fit:fill;
+    background-repeat: no-repeat;
+}
+.img3 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    background-repeat: no-repeat;
+}
+.img4 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    background-repeat: no-repeat;
+}
+.img5 img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    background-repeat: no-repeat;
+}
+.image h2{
+    color: white;
+    padding-top: 20px;
+}
+
+.first{
+    height: 100vh;
+    display: flex;
+    color: white;
+    background-color: black;
+    border-top: 2px solid whitesmoke;
+}
+.die2{
+  background-image: url("img2.jpg");
+  object-fit: cover;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  padding-top: 30px;
+}
+.glass{
+    border: 2px solid black;
+    height: 60vh;
+    width: 100vw;
+}
+.imo{
+    padding-top: 260px;
+    padding-left: 50px;
+
+}
+.imo h1{
+    font-size: 60px;
+    font-weight: 700;
+}
+.imo p{
+    font-size: 20px;
+    font-weight: 700;
+    padding-top: 15px;
+    color: white;
+}
+.die3{
+  background-image: url("kids.png");
+  object-fit: cover;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  margin-top: 97px;
+}
+.die4{
+  background-image: url("image\ for.jpg");
+  object-fit: cover;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  margin-top: 150px;
+}
+.watch{
+    height: 100vh;
+    background-color: black;
+    border-top: 2px solid whitesmoke;
+}
+.zyn{
+    padding-top: 200px;
+    padding-left: 140px;
+    color: white;
+}
+.zyn h1{
+    font-size: 60px;
+    font-weight: 900;
+}
+.zyn p{
+    font-size: 20px;
+    font-weight: 700;
+}
+.zyn button{
+    padding: 7.5px;
+    width: 90px;
+    margin-top: 30px;
+    background-color: rgba(228, 61, 32, 0.877);
+    border: none;
+    color: white;
+}
+.but2{
+    margin-left: 10px;
+}
+.select{
+    height: 100vh;
+    background-color: black;
+    color: white;
+    border-top: 2px solid whitesmoke;
+}
+.select select{
+    width: 60vw;
+}
+.rony{
+    padding-top: 50px;
+    padding-left: 250px;
+}
+select{
+    padding: 20px;
+    margin-top: 20px;
+    border: none;
+    background-color: rgba(102, 97, 97, 0.521);
+    color: white;
+}
+.select h1{
+    font-size: 40px;
+    font-weight: 900;
+    padding-left: 90px;
+}
+.knif{
+    width: 50vw;
+    padding: 30px;
+}
+.noor{
+    padding-left: 80px;
+    padding-top: 20px;
+}
+.tag{
+    padding-left: 50px;
+    padding-top: 20px;
+    margin-left: 20px;
+}
+.tag input{
+     padding: 13px;
+   width: 300px;
+   background-color: rgba(43, 41, 41, 0.651);
+   color: white;
+   border: none;
+    border: 1px solid white;
+}
+.tag button{
+     padding: 9px;
+    width: 150px;
+     background-color:rgba(228, 61, 32, 0.877) ;
+    color: white;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+}
+.footer{
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: black;
+    border-top: 2px solid whitesmoke;
+} 
+.web{
+    padding: 10px;
+    width: 130px;
+    border: 2px solid white;
+}
+.date p{
+    padding: 10px;
+}
+.people p{
+    padding: 10px;
+}
+.now p{
+    padding: 10px;
+}
+.footer a{
+    text-decoration: none;
+    color: white;
+}
+.paper i{
+    color: white;
+    font-size: 25px;
+    padding: 5px;
+    margin-top: 60px;
+}
+
+
+
+
+
+
+
